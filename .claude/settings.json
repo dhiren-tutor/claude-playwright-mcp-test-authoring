@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run typecheck)",
+      "Bash(npx playwright test:*)",
+      "mcp__playwright"
+    ]
+  }
+}

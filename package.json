@@ -1,0 +1,22 @@
+{
+  "name": "claude-playwright-mcp-test-authoring",
+  "version": "1.0.0",
+  "description": "Playwright test suite authored with Claude Code and the Playwright MCP server: a reviewable plan, author, heal workflow.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:smoke": "playwright test --grep @smoke",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "Dhirendra Thakur",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
