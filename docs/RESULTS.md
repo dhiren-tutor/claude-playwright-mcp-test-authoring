@@ -14,6 +14,7 @@ Fill this in with your own measurements. Do not publish numbers you did not reco
 | Inventory sorting | | | | | |
 | Cart | | | | | |
 | Checkout (happy + negative) | | | | | |
+| Product detail (open from list) | | ~5.5 min | Yes | None | 1 test written |
 
 ## Quality check
 | Metric | Manual | Claude Code + MCP |
