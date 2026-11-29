@@ -5,3 +5,5 @@ blob-report/
 playwright/.cache/
 .auth/
 .DS_Store
+.claude/settings.local.json
+.playwright-mcp/
