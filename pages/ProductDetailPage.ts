@@ -25,4 +25,13 @@ export class ProductDetailPage {
   async backToProducts(): Promise<void> {
     await this.backToProductsButton.click();
   }
+
+  async getPrice(): Promise<number> {
+    const priceText = await this.itemPrice.textContent();
+    return parseFloat(priceText?.replace('$', '') || '0');
+  }
+
+  async getName(): Promise<string> {
+    return (await this.itemName.textContent()) || '';
+  }
 }

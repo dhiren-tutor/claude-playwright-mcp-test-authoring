@@ -10,4 +10,21 @@ test.describe('Product Detail', () => {
     await inventoryPage.openProduct(products.backpack);
     await productDetailPage.expectLoaded(products.backpack);
   });
+
+  test('detail page shows same name and price as inventory list', async ({ inventoryPage, productDetailPage }) => {
+    const productName = products.backpack;
+    const inventoryNames = await inventoryPage.getNames();
+    const inventoryPrices = await inventoryPage.getPrices();
+    const idx = inventoryNames.indexOf(productName);
+    const expectedPrice = inventoryPrices[idx];
+
+    await inventoryPage.openProduct(productName);
+    await productDetailPage.expectLoaded(productName);
+
+    const detailName = await productDetailPage.getName();
+    const detailPrice = await productDetailPage.getPrice();
+
+    expect(detailName).toBe(productName);
+    expect(detailPrice).toBe(expectedPrice);
+  });
 });
