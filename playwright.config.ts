@@ -1,4 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
+import dotenv from 'dotenv';
+
+dotenv.config({ quiet: true });
 
 export default defineConfig({
   testDir: './tests',
@@ -6,7 +9,11 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 2 : undefined,
-  reporter: [['list'], ['html', { open: 'never' }]],
+  reporter: [
+    ['list'],
+    ['html', { open: 'never' }],
+    ['./src/reporters/ai-triage-reporter.ts'],
+  ],
   use: {
     baseURL: 'https://www.saucedemo.com',
     // SauceDemo exposes `data-test` rather than Playwright's default `data-testid`.

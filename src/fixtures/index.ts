@@ -1,8 +1,8 @@
-import { test as base } from '@playwright/test';
-import { CartPage } from '../pages/CartPage';
-import { CheckoutPage } from '../pages/CheckoutPage';
-import { InventoryPage } from '../pages/InventoryPage';
-import { LoginPage } from '../pages/LoginPage';
+import { test as base } from './base.fixture';
+import { CartPage } from '../../pages/CartPage';
+import { CheckoutPage } from '../../pages/CheckoutPage';
+import { InventoryPage } from '../../pages/InventoryPage';
+import { LoginPage } from '../../pages/LoginPage';
 
 interface PageFixtures {
   loginPage: LoginPage;
@@ -26,4 +26,4 @@ export const test = base.extend<PageFixtures>({
   },
 });
 
-export { expect } from '@playwright/test';
+export { expect } from './base.fixture';

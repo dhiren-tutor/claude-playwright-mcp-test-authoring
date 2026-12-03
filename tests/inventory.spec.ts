@@ -1,4 +1,4 @@
-import { expect, test } from '../fixtures';
+import { expect, test } from '../src/fixtures';
 import { products } from '../test-data';
 
 test.describe('Inventory', () => {

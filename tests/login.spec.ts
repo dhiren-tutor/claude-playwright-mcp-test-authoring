@@ -1,4 +1,4 @@
-import { expect, test } from '../fixtures';
+import { expect, test } from '../src/fixtures';
 import { users } from '../test-data';
 
 // Login specs must start logged out, so they ignore the saved session.
